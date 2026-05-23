@@ -1,8 +1,0 @@
-1. ¿Por qué una PriorityQueue es mejor que una Queue normal?
-
-Porque una PriorityQueue permite atender primero a los estudiantes con mayor prioridad, como los casos urgentes. En una Queue normal los estudiantes se atienden únicamente en el orden en que llegan (FIFO), sin importar la urgencia.
-
-
-2. ¿Por qué un RBT o Splay Tree podría ser mejor que un BST normal?
-
-Porque un BST normal puede desbalancearse y volverse parecido a una lista enlazada, haciendo las operaciones más lentas. Los árboles RBT y Splay Tree mantienen el árbol balanceado o semibalanceado, logrando búsquedas e inserciones más eficientes cercanas a O(log n).
